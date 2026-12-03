@@ -1,6 +1,6 @@
 # ================= Configuration =================
-$minVersion      = [Version]"25.0.0.36"
-$specialVersions = @("21.0.1.12", "21.0.1.12.1")
+$minVersion      = [Version]"25.0.0.36" ###Please update the version as per your requirements.
+$specialVersions = @("21.0.1.12", "21.0.1.12.1") ###Please update the version as per your requirements.
 $logPath         = "C:\Temp\CorrettoCleanup.log"
 $global:ErrorFlag = $false
 
